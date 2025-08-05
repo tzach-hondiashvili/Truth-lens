@@ -36,4 +36,5 @@ Thumbs.db
 
 # Temporary files
 tmp/
-temp/
+temp/server/.env
+client/.env
