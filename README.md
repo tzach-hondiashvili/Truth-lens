@@ -2,6 +2,8 @@
 
 An intelligent web application that analyzes content for misinformation, bias, and source reliability using AI.
 
+link: [preview](https://drive.google.com/file/d/1-p_npYW72FshOfrVTMOwCQ0JBVKqoTm1/view?usp=sharing)
+
 ## Features
 
 - **Content Analysis**: Analyze tweets, headlines, and short-form content
